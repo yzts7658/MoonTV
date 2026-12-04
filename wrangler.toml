@@ -1,0 +1,9 @@
+name = "moontv"
+main = ".vercel/output/static/_worker.js/index.js"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "moontv-db"
+database_id = "816082ae-672c-418e-a302-3b328b293f8a"
