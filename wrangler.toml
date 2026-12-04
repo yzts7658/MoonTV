@@ -7,3 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 binding = "DB"
 database_name = "moontv-db"
 database_id = "816082ae-672c-418e-a302-3b328b293f8a"
+[vars]
+NEXT_PUBLIC_STORAGE_TYPE = "d1"
+USERNAME = "adminESPN"
+PASSWORD = "508117"
